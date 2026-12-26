@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "connectionName": "宽带连接",
+  "username": "your-broadband-account",
+  "passwordFile": "password.dpapi",
+  "startupDelaySeconds": 2,
+  "checkIntervalSeconds": 3,
+  "maxCheckIntervalSeconds": 30,
+  "dialTimeoutSeconds": 45,
+  "retryDelaySeconds": 5,
+  "maxRetryDelaySeconds": 300,
+  "logFile": "autodial.log",
+  "logMaxBytes": 1048576
+}

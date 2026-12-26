@@ -1,0 +1,18 @@
+# Local credentials and runtime state
+AutoDial/config.json
+AutoDial/password.dpapi
+AutoDial/*.pid
+
+# Runtime logs
+AutoDial/*.log
+AutoDial/*.log.old
+
+# Machine-specific build output (recreated by Install-AutoDial.ps1)
+AutoDial/AutoDialDaemon.exe
+AutoDial/AutoDialDaemon.new.exe
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
